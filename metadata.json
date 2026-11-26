@@ -1,0 +1,8 @@
+{
+  "name": "CampusFind",
+  "description": "AI-powered university Lost & Found platform with multimodal photo analysis, intelligent match scoring, natural-language search, and administrative review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
